@@ -1,9 +1,9 @@
 # job-find
 
 #### 介绍
-注意Flutter版本为2.2.3
-gradle-tools 4.1.0
-gradle 6.5
++ 注意Flutter版本为2.2.3
++ gradle-tools 4.1.0
++ gradle 6.5
 
 #### 软件架构
 软件架构说明

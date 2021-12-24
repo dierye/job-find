@@ -10,13 +10,12 @@ import 'package:job_ui/screens/user_widget/custom_button.dart';
 import 'package:job_ui/screens/user_widget/custom_text.dart';
 import 'package:job_ui/screens/user_widget/custom_textfield.dart';
 import 'package:job_ui/screens/user_widget/wsizedb.dart';
+import 'package:job_ui/util/utils.dart';
 
 // ignore_for_file: prefer_const_constructors
 
 class SigninScreen extends StatefulWidget {
-  final int role;
-
-  const SigninScreen({Key key, @required this.role});
+  int role;
 
   @override
   _SigninScreenState createState() => _SigninScreenState();
@@ -28,6 +27,12 @@ class _SigninScreenState extends State<SigninScreen> {
 
   @override
   Widget build(BuildContext context) {
+    Utils.getPreferencesRole().then((value) {
+      print("role--" + widget.role.toString());
+      setState(() {
+        widget.role = value;
+      });
+    });
     return BlocListener<AuthcubitCubit, AuthcubitState>(
         listener: (context, state) async {
           if (state is AuthcubitLoged) {
@@ -172,7 +177,7 @@ class _SigninScreenState extends State<SigninScreen> {
                       context,
                       MaterialPageRoute(
                           builder: (context) =>
-                              Home(title: Common().appName, initialIndex: 0,role: widget.role,)),
+                              Home(title: Common().appName, initialIndex: 0,)),
                     );
                   },
                 ),

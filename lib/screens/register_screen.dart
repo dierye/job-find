@@ -265,7 +265,7 @@ class _SignUpScreenState extends State<SignUpScreen> {
                         Navigator.push(
                           context,
                           MaterialPageRoute(
-                              builder: (context) => SigninScreen(role: 1,)),
+                              builder: (context) => SigninScreen()),
                         );
                       },
                       child: TextWidget(

@@ -19,7 +19,6 @@ class _SelectRoleState extends State<SelectRole> {
         statusBarColor: Common().backgroundColor1,
         statusBarBrightness: Brightness.light));
 
-
     return SafeArea(
       child: Scaffold(
         backgroundColor: Common().backgroundColor1,
@@ -56,9 +55,7 @@ class _SelectRoleState extends State<SelectRole> {
                           //跳转到第二个界面
                           context,
                           MaterialPageRoute(
-                              builder: (context) => SigninScreen(
-                                    role: 0,
-                                  )),
+                              builder: (context) => SigninScreen()),
                         )
                       },
                   style: ButtonStyle(
@@ -99,10 +96,7 @@ class _SelectRoleState extends State<SelectRole> {
                   Navigator.push(
                     //跳转到第二个界面
                     context,
-                    MaterialPageRoute(
-                        builder: (context) => SigninScreen(
-                              role: 1,
-                            )),
+                    MaterialPageRoute(builder: (context) => SigninScreen()),
                   )
                 },
                 style: ButtonStyle(

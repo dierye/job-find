@@ -62,13 +62,14 @@ class PostJob extends StatelessWidget {
     }
 
     return Scaffold(
+      resizeToAvoidBottomInset: false,
       backgroundColor: Common().backgroundColor1,
       body: Column(
         children: [
           Padding(
               padding: const EdgeInsets.only(top: 20),
               child: Widgets().appBar(context, "normal", 2, "招聘信息", null)),
-          Divider(height: 1,color: Colors.white),
+          Divider(height: 1, color: Colors.white),
           Container(
               height: MediaQuery.of(context).size.height * 0.85,
               padding: const EdgeInsets.only(left: 20, right: 20),
@@ -155,7 +156,6 @@ class PostJob extends StatelessWidget {
                           contentPadding: EdgeInsets.all(10)),
                     ),
                   ),
-
                   Row(
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       children: [

@@ -10,7 +10,7 @@ import 'package:page_transition/page_transition.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 class Bookmarks extends StatefulWidget {
-  int role = -1;
+  int role;
 
   @override
   _BookmarksState createState() => _BookmarksState();
@@ -241,7 +241,7 @@ class _BookmarksState extends State<Bookmarks> {
       });
     });
     return Container(
-        child: widget.role == -1
+        child: widget.role == null
             ? Padding(
                 padding: new EdgeInsets.fromLTRB(0.0, 35.0, 0.0, 0.0),
                 child: Center(

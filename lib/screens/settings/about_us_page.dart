@@ -8,7 +8,9 @@ class AboutUsPage extends StatelessWidget {
   static MaterialPageRoute getPageRoute() {
     return MaterialPageRoute(builder: (_) => AboutUsPage());
   }
+
   const AboutUsPage({Key key}) : super(key: key);
+
   Widget _getUtilRos(context, String text,
       {Function onPressed,
       IconData icon = GIcons.chevron_right_24,
@@ -23,17 +25,18 @@ class AboutUsPage extends StatelessWidget {
             size: 18,
           ),
         SizedBox(width: 14),
-        Text(
-          text,
-          style: Theme.of(context).textTheme.subtitle1.copyWith(fontSize: 14, fontWeight: FontWeight.bold)
-        ),
+        Text(text,
+            style: Theme.of(context)
+                .textTheme
+                .subtitle1
+                .copyWith(fontSize: 14, fontWeight: FontWeight.bold)),
         Text(
           selectedText,
           style: Theme.of(context).textTheme.subtitle2,
         ),
         Spacer(),
         Icon(
-          GIcons.chevron_right_24,
+          Icons.chevron_right,
           color: Theme.of(context).colorScheme.onSurface,
           size: 18,
         ),
@@ -51,18 +54,16 @@ class AboutUsPage extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: <Widget>[
-
           Divider(height: 0),
-          _getUtilRos(context, "Github", icon: GIcons.github_2, onPressed: () {
+          _getUtilRos(context, "Github", icon: Icons.merge_type, onPressed: () {
             launch("https://github.com/TheAlphamerc");
           }),
           Divider(height: 0),
-          _getUtilRos(context, "视频", icon: GIcons.youtube_play,
-              onPressed: () {
+          _getUtilRos(context, "视频", icon: Icons.video_library, onPressed: () {
             launch("https://www.youtube.com/user/sonusharma045sonu");
           }),
           Divider(height: 0),
-          _getUtilRos(context, "博客", icon: GIcons.link_external_24,
+          _getUtilRos(context, "博客", icon: Icons.rate_review,
               onPressed: () {
             launch("https://dev.to/thealphamerc");
           }),
@@ -77,14 +78,14 @@ class AboutUsPage extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: <Widget>[
-          _getUtilRos(context, "Apk 下载", icon: GIcons.link_external_24,
+          _getUtilRos(context, "Apk 下载", icon: Icons.add_to_home_screen,
               onPressed: () {
             launch(Config.appLink);
           }),
           Divider(height: 0),
-          _getUtilRos(context, "工程下载", icon: GIcons.link_external_24,
+          _getUtilRos(context, "工程下载", icon: Icons.move_to_inbox,
               onPressed: () {
-            launch("https://github.com/TheAlphamerc/flutter_octo_job_search");
+            launch("https://gitee.com/yang_shan_quan/job-find.git");
           }),
         ],
       ),
@@ -100,7 +101,10 @@ class AboutUsPage extends StatelessWidget {
     return Scaffold(
       backgroundColor: Theme.of(context).backgroundColor,
       appBar: AppBar(
-         title: Title(title: "关于", child: Text("关于我们"), color: Theme.of(context).textTheme.bodyText1.color),
+        title: Title(
+            title: "关于",
+            child: Text("关于我们"),
+            color: Theme.of(context).textTheme.bodyText1.color),
       ),
       body: Container(
         padding: EdgeInsets.symmetric(horizontal: 0, vertical: 16),

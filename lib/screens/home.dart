@@ -13,10 +13,10 @@ import 'package:page_transition/page_transition.dart';
 
 class Home extends StatefulWidget {
   final String title;
-  final int role;
+  int role;
   final int initialIndex;
 
-  Home({Key key, @required this.title, @required this.initialIndex, this.role});
+  Home({Key key, @required this.title, @required this.initialIndex});
 
   @override
   _HomeState createState() => _HomeState();
@@ -157,6 +157,12 @@ class _HomeState extends State<Home> {
 
   @override
   Widget build(BuildContext context) {
+    Utils.getPreferencesRole().then((value) {
+      print("role--" + widget.role.toString());
+      setState(() {
+        widget.role = value;
+      });
+    });
     return WillPopScope(
         child: Scaffold(
           body: SafeArea(

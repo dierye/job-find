@@ -8,12 +8,139 @@
 #### 软件架构
 软件架构说明
 
+## 实体类
 
-#### 安装教程
+### 学生 Student
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+```java
+private Integer id;
+private String account;
+private String password;
+private Integer grade;
+private String academy;
+```
+
+### 公司 Company
+
+```java
+private Integer id;
+private String account;//邮箱
+private String password;
+private String name;
+private String code;
+private String industry;
+private String phone;
+```
+
+### 招聘会 Recruit
+
+```java
+private Integer id;
+@JsonFormat(pattern="yyyy-MM-dd HH:mm:ss",timezone = "GMT+8")
+private Date startTime;
+private String place;
+private Integer companyId;
+private String companyName;
+private Integer staus;//0正在审核 1成功 2失败
+private String reason;//失败原因
+private String info;
+private String picture;
+private Integer outdata;
+private Integer maxnum;
+```
+
+### 注册 Register
+
+```java
+private Integer id;
+private String mail;
+private String password;
+private String code;
+private String name;
+private String industry;
+private String phone;
+private String info;
+```
+
+## 返回格式
+
+```json
+data:{
+    code: 0[success],1[fail],
+	msg: 信息,
+	data: Object
+}
+```
+
+## 学生 ```url: /student```
+
+### 登陆功能
+
+```json
+url: /login
+输入: account, password
+输出: Student
+```
+
+### 所有招聘信息
+
+```json
+url: /alljob get
+输入：空
+输出：List<Recruit>
+```
+
+### 参加的招聘会
+
+```json
+url: /myJoin get
+输入：id:学号
+输出：List<Recruit>
+```
+
+### 参加招聘会
+
+```json
+url: /join 
+输入: student_id, recruit_id
+输出：成功或失败
+```
+
+### 查看公司信息
+
+```json
+url: /getCompanyInfo
+输入：company_id
+输出：Company
+```
+
+## 公司 ```url: /company```
+
+### 注册
+
+```json
+url: /register
+输入：Register
+输出：
+```
+
+### 登陆
+
+```json
+url: /getMyRecruits
+输入: id
+输出: List<Recruit>
+```
+
+### 申请招聘
+
+```json
+url: /registerRecruits
+输入: Recruit
+输出: 
+```
+
+
 
 #### 使用说明
 

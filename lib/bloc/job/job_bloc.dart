@@ -2,10 +2,11 @@ import 'dart:async';
 import 'dart:developer' as developer;
 import 'package:bloc/bloc.dart';
 import 'package:equatable/equatable.dart';
-import 'package:flutter_octo_job_search/bloc/job/job_model.dart';
-import 'package:flutter_octo_job_search/resources/gatway/api_gateway.dart';
-import 'package:flutter_octo_job_search/resources/repository.dart';
+import 'package:job_ui/bloc/job/job_model.dart';
+import 'package:job_ui/resources/gatway/api_gateway.dart';
+import 'package:job_ui/resources/repository.dart';
 import 'package:get_it/get_it.dart';
+import 'package:job_ui/bloc/job/job_model.dart';
 
 part 'job_event.dart';
 part 'job_state.dart';

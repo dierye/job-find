@@ -1,7 +1,7 @@
-import 'package:flutter_octo_job_search/bloc/job/job_model.dart';
-import 'package:flutter_octo_job_search/helper/config.dart';
-import 'package:flutter_octo_job_search/resources/dio_client.dart';
-import 'package:flutter_octo_job_search/resources/gatway/api_gateway.dart';
+import 'package:job_ui/bloc/job/job_model.dart';
+import 'package:job_ui/helper/config.dart';
+import 'package:job_ui/resources/dio_client.dart';
+import 'package:job_ui/resources/gatway/api_gateway.dart';
 
 class ApiGatewayImpl implements ApiGateway {
   final DioClient _dioClient;
@@ -33,7 +33,7 @@ class ApiGatewayImpl implements ApiGateway {
           url: 'www.baidu.com',
           createdAt: '2021-12-03',
           company: '字节跳动',
-          companyUrl: 'www.baidu.com',
+          status: 'www.baidu.com',
           location: '北京',
           title: '服务端开发高级工程师 20-40K·15薪',
           description: '职位描述\n1、参与数据平台服务端的设计，研发以及文档编写，独立完成需求分析，测试，上线工作；\n2、对需求进行技术选型，开发，确保设计合理；\n3、对大数据平台新技术的预研探索和选型，新功能的设计、评审和研发。',
@@ -46,7 +46,7 @@ class ApiGatewayImpl implements ApiGateway {
           url: 'www.baidu.com',
           createdAt: '2021-12-03',
           company: '新奥新智科技有限公司',
-          companyUrl: 'www.baidu.com',
+          status: 'www.baidu.com',
           location: '北京',
           title: 'Java全栈 25-40K·14薪',
           description: '职位描述\n1、参与数据平台服务端的设计，研发以及文档编写，独立完成需求分析，测试，上线工作；\n2、对需求进行技术选型，开发，确保设计合理；\n3、对大数据平台新技术的预研探索和选型，新功能的设计、评审和研发。',
@@ -59,7 +59,7 @@ class ApiGatewayImpl implements ApiGateway {
           url: 'www.baidu.com',
           createdAt: '2021-12-01',
           company: '字节跳动',
-          companyUrl: 'www.baidu.com',
+          status: 'www.baidu.com',
           location: '北京',
           title: 'Java后端开发工程师（南京） 15-30K·16薪',
           description: '工作职责:\n1、负责证券业务后台的整体设计，核心代码的开发工作；\n2、参与产品的需求及设计文档的编写；\n3、了解项目需求，完成系统设计、系统架构、编码实现、测试等工作；\n4、持续完善系统功能，解决系统遇到的业务、技术方面问题，推行可行的改进方案；\n5、完成公司交办的其他工作。',
@@ -72,7 +72,7 @@ class ApiGatewayImpl implements ApiGateway {
           url: 'www.baidu.com',
           createdAt: '2021-11-03',
           company: '百度',
-          companyUrl: 'www.baidu.com',
+          status: 'www.baidu.com',
           location: '北京',
           title: '服务端开发高级工程师 20-40K·15薪',
           description: '职位描述\n1、参与数据平台服务端的设计，研发以及文档编写，独立完成需求分析，测试，上线工作；\n2、对需求进行技术选型，开发，确保设计合理；\n3、对大数据平台新技术的预研探索和选型，新功能的设计、评审和研发。',

@@ -1,5 +1,5 @@
-import 'package:flutter_octo_job_search/bloc/job/job_model.dart';
-import 'package:flutter_octo_job_search/resources/gatway/api_gateway.dart';
+import 'package:job_ui/bloc/job/job_model.dart';
+import 'package:job_ui/resources/gatway/api_gateway.dart';
 
 class Repository{
    final ApiGateway apiGatway;

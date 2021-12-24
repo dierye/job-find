@@ -3,16 +3,16 @@ import 'dart:convert';
 class JobModel {
     JobModel({
         this.id,
-        this.type,
-        this.url,
-        this.createdAt,
-        this.company,
-        this.companyUrl,
-        this.location,
         this.title,
-        this.description,
-        this.howToApply,
+        this.company,
+        this.location,
         this.companyLogo,
+        this.createdAt,
+        this.description,
+        this.url,
+        this.type,
+        this.status,
+        this.howToApply,
     });
 
     final String id;
@@ -20,7 +20,7 @@ class JobModel {
     final String url;
     final String createdAt;
     final String company;
-    final String companyUrl;
+    final String status;
     final String location;
     final String title;
     final String description;
@@ -46,7 +46,7 @@ class JobModel {
             url: url ?? this.url,
             createdAt: createdAt ?? this.createdAt,
             company: company ?? this.company,
-            companyUrl: companyUrl ?? this.companyUrl,
+            status: companyUrl ?? this.status,
             location: location ?? this.location,
             title: title ?? this.title,
             description: description ?? this.description,
@@ -64,7 +64,7 @@ class JobModel {
         url: json["url"] == null ? null : json["url"],
         createdAt: json["created_at"] == null ? null : json["created_at"],
         company: json["company"] == null ? null : json["company"],
-        companyUrl: json["company_url"] == null ? null : json["company_url"],
+        status: json["company_url"] == null ? null : json["company_url"],
         location: json["location"] == null ? null : json["location"],
         title: json["title"] == null ? null : json["title"],
         description: json["description"] == null ? null : json["description"],
@@ -78,7 +78,7 @@ class JobModel {
         "url": url == null ? null : url,
         "created_at": createdAt == null ? null : createdAt,
         "company": company == null ? null : company,
-        "company_url": companyUrl == null ? null : companyUrl,
+        "company_url": status == null ? null : status,
         "location": location == null ? null : location,
         "title": title == null ? null : title,
         "description": description == null ? null : description,

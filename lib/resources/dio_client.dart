@@ -1,7 +1,7 @@
 import 'dart:io';
 import 'package:dio/dio.dart';
 import 'package:flutter/cupertino.dart';
-import 'package:flutter_octo_job_search/resources/exceptions.dart';
+import 'package:job_ui/resources/exceptions.dart';
 
 class DioClient {
   final Dio _dio;
